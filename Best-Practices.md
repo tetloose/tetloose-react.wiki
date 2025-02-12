@@ -1,5 +1,3 @@
-# Best Practices
-
 This is a collection of best practices and conventions to follow with this project
 
 ## PR Checklist
