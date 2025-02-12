@@ -46,7 +46,7 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 
 `npm run storybook` Launches Storybook in development mode.
 
-## Start
+## React
 
 `npm run dev` Launches App in development mode.
 
