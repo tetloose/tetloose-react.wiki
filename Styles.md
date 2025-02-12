@@ -1,5 +1,3 @@
-# Styles
-
 ## Entry
 
 - `./src/app.scss`: Global styles
