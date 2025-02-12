@@ -1,5 +1,3 @@
-# Colors
-
 This documentation explains the color settings and utilities used in the project. It covers how to retrieve colors from the Sass map and how to apply color properties using a CSS extend.
 
 ## Colors Settings (src/styles/settings/colors.scss)
