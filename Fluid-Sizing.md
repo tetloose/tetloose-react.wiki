@@ -1,5 +1,3 @@
-# Fluid Sizing
-
 Sizing is based on base value of 4x called **spacing** -> `src/styles/settings/variables.scss`:
 
 ```
