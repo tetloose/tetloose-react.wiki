@@ -1,5 +1,3 @@
-# Typography
-
 ## Import fonts globally
 
 Add fonts to `src/fonts`.
