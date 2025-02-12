@@ -1,0 +1,91 @@
+# CRUD
+
+## JSON Files
+
+These are split up into each endpoint and stored in `public/api`.
+
+## Functions
+
+CRUD functions are store in `src/crud`.
+
+### Request
+
+`src/crud/request.crud.ts`
+
+This function takes 3 arguments.
+
+* Url -> api Url
+* Method -> api method 'GET', 'PUT', 'PATCH', 'POST', 'DELETE'
+* Body -> Data payload
+
+### API Url
+
+`src/crud/api-url.crud.ts`
+
+This function is used to build the api url it takes 4 arguments
+
+#### Urls
+
+`src/crud/Api/api-urls.ts`: `union type`
+
+#### Resource
+
+The endpoints are strickle typed, but each endpoint might have a resource that handles CRUD functions. E.g. `https://api-url/users/${id}` We can pass id as the resource and attach functions to it like GET, PUT, PATCH, POST, DELETE.
+
+#### Params
+
+These are params added to the api url, e.g. `id=1\&user\_name=James` this will return `https://api-url/endpoint?id=1&user_name=James`.
+
+#### Page
+
+This is used for pagination, this will access the endpoint `page_number` to retrieve the results for that page.
+
+### useRead
+
+`src/crud/use-read.crud.ts`
+
+This function is used to query the data, check if there is a cached version return that or request more data.
+
+Takes an object arguments that relates to the API function except for `key`.
+
+```
+{
+    url: ApiUrlProps;
+    resource?: string;
+    params?: string;
+    key?: string;
+    refetch?: number;
+    enabled?: boolean;
+}
+```
+
+#### Usage
+
+```tsx
+const [shouldFetch, setShouldFetch] = useState(false)
+
+const { data, isLoading } = useRead({
+    url: 'foo-bar',
+    resource: 'sample.json',
+    params: `index=${1}&foo=bar`,
+    key: 'sample-query-key',
+    refetch: 1000 * 5,
+    enabled: shouldFetch,
+})
+
+const onClick = () => setShouldFetch(true);
+```
+
+## useRead
+
+This is a basic query to pull data from `api/content.json`.
+
+```tsx
+    const {
+        data: content,
+        isPending: contentPending
+    } = useRead('content')
+```
+
+From this request we have access to the data and **contentPending**.
+
