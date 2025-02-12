@@ -44,12 +44,12 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 
 ## Storybook
 
-1. `npm run storybook` Launches Storybook in development mode.
+`npm run storybook` Launches Storybook in development mode.
 
 ## Start
 
-1. `npm run dev` Launches App in development mode.
+`npm run dev` Launches App in development mode.
 
 ## ViTest
 
-1. `npm run test` - Launches the test runner in the interactive watch mode.
+`npm run test` - Launches the test runner in the interactive watch mode.
