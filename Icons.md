@@ -1,5 +1,3 @@
-# Introduction
-
 The icons are located in `public/assets/icons`.
 
 # How to update
