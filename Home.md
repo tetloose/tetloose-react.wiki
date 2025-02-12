@@ -17,7 +17,7 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 ## Features
 
 - Typescript
-- Jest
+- Vitest
 - SCSS modules
 - SCSS
 - React Router
@@ -53,6 +53,6 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 
 1. `npm run start` Launches App in development mode.
 
-## Jest
+## Vitest
 
 1. `npm run test` - Launches the test runner in the interactive watch mode.
