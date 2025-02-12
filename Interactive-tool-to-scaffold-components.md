@@ -1,5 +1,3 @@
-# Interactive tool to scaffold components.
-
 `npm run gen:component`, follow the prompts.
 
 ```
