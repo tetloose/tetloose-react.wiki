@@ -41,7 +41,6 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 1. `git clone git@github.com:tetloose/tetloose-react-ts-vite-storybook.git`
 2. `cmd shift p recommended` install recommended plugins
 3. `npm run setup`
-4. Storybook will automatically load on `http://localhost:6006/`
 
 ## Storybook
 
@@ -49,7 +48,7 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 
 ## Start
 
-1. `npm run start` Launches App in development mode.
+1. `npm run dev` Launches App in development mode.
 
 ## ViTest
 
