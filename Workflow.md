@@ -1,5 +1,3 @@
-# Workflow
-
 ## Git
 
 Use git flow, e.g:
