@@ -1,5 +1,3 @@
-# Variables
-
 This document outlines the SASS variables used throughout the project. These variables define layout, typography, spacing, transitions, and more to ensure a consistent design system.
 
 ## Layout
