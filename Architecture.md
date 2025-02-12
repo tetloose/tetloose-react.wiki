@@ -1,5 +1,3 @@
-# Architecture
-
 In the context of coding and component-based architecture, the terms "Foundation", "atom", "component" and "layout" are often used to describe different levels of abstraction and reusability within a webpage / web-app.
 
 ## Foundations - (Design Tokens):
