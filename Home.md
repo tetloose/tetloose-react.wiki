@@ -1,5 +1,3 @@
-# Introduction
-
 ## Recommended VSCode Extensions
 
 `cmd shift p` then type recommended.
