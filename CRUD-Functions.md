@@ -1,5 +1,3 @@
-# CRUD
-
 ## JSON Files
 
 These are split up into each endpoint and stored in `public/api`.
