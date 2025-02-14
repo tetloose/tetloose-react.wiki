@@ -1,4 +1,4 @@
-`npm run gen:component`, follow the prompts.
+`yarn gen:component`, follow the prompts.
 
 ```
 Enter component location:
