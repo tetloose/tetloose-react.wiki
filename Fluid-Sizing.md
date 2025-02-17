@@ -25,7 +25,7 @@ If the value spacing in variables changes, the entire application gets updated w
 
 ## Sizing
 
-Sizing function is used to convert px values into vw units to achieve fluid sizing. See `src/styles/settings/variables.scss` for sizing variables, these can be adjusted depending on the desired scale.
+Sizing function is used to convert px values into vw units to achieve fluid sizing. See `src/styles/mixins/sizing.scss` for sizing variables, these can be adjusted depending on the desired scale.
 
 ```
 $vw-min: vars(breakpoint, med);
@@ -56,7 +56,7 @@ See: `src/styles/mixins/sizing.scss`
 ## Switching between Fluid and Rem
 
 ```
-layout: (
+settings: (
   browser-context: 16px,
   spacing: 4px,
   rem: true <---- (set to false for fluid sizing)
