@@ -35,9 +35,6 @@ When Rem is set to `true` -> `$vars.settings.rem = true`.
 
 ## Row
 
-- gutter: `16px`
-  *Description*: Row Column gutter size left and right.
-
 - columns: `12`
   *Description*: Define the column amount for Column component.
 
