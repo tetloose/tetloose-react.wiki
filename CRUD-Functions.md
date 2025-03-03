@@ -71,7 +71,7 @@ The **useRead** hook is a custom hook that leverages React Query to fetch data f
 ## Usage
 
 ```tsx
-import { useRead } from '@crud/Read/use-read.hooks'
+import { useRead } from '@crud/Read/use-read.crud'
 
 const MyComponent = () => {
   const { data, isPending, isFetching, isSuccess, error, refetch } = useRead({
@@ -148,7 +148,7 @@ The **useMutate** hook is a custom React hook that simplifies performing API mut
 ## Usage
 
 ```tsx
-import { useMutate } from '@crud/Mutate/use-mutate.hooks'
+import { useMutate } from '@crud/Mutate/use-mutate.crud'
 
 const MyComponent = () => {
   const { isPending, isSuccess, error, mutation } = useMutate({
@@ -236,7 +236,7 @@ The **usePagination** hook is a custom hook that leverages React Query’s `useI
 ## Usage
 
 ```tsx
-import { usePagination } from '@crud/UsePagination/use-pagination.hooks'
+import { usePagination } from '@crud/Pagination/use-pagination.crud'
 
 const PaginatedComponent = () => {
   const {
