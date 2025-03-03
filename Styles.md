@@ -1,6 +1,6 @@
 ## Entry
 
-- `./src/app.scss`: Global styles
+`./src/app.scss`: Global styles
 
 ### Reset
 
