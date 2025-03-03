@@ -53,3 +53,12 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 ## ViTest
 
 `yarn test` - Launches the test runner in the interactive watch mode.
+
+## Issues
+
+For linting to work, there is an issue with vite-plugin-checker + meow latest versions, due to watch failing to track deleted fields after next tick. Latest stable working versions.
+
+`"meow": "9.0.0"`
+`"vite-plugin-checker": "0.8.0"`
+
+https://github.com/fi3ework/vite-plugin-checker/issues/461
